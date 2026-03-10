@@ -44,6 +44,14 @@ h4 {
 }
 
 /* ── NAV ── */
+
+.nav-logo img {
+    height: 60px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
 nav {
     position: fixed;
     top: 0;
